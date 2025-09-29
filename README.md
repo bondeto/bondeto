@@ -26,6 +26,7 @@ I aim for:
 ### 📈 GitHub Stats
 ![Your GitHub stats](https://github-readme-stats.vercel.app/api?username=bondeto&show_icons=true&theme=radical)
 
+[![Buy me a coffee](https://img.shields.io/badge/Support-Buy%20Me%20A%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=000)](https://www.buymeacoffee.com/digigatewa7)
 
 ---
 
