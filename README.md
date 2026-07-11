@@ -1,7 +1,11 @@
 <!-- ══════════════════════════ HEADER ══════════════════════════ -->
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&pause=800&color=39D353&center=true&vCenter=true&width=760&height=70&lines=%24+ssh+bondeto%40dev.local;Welcome+to+my+terminal.+Type+'help'+to+begin.;Full-Stack+Engineer+%2F%2F+Mobile+%2F%2F+Algo-Trading" alt="typing banner" />
+<h2><code>bondeto@dev</code> : <code>~/</code> $ whoami</h2>
+
+<b>Full-Stack Engineer</b> · Mobile · Algo-Trading &nbsp;—&nbsp; <i>keep it smart, keep it simple.</i>
+
+<br/><br/>
 
 <img src="https://komarev.com/ghpvc/?username=bondeto&style=flat-square&color=39D353&label=VISITORS" alt="visitors" />
 <img src="https://img.shields.io/badge/uptime-coding_since_2016-39D353?style=flat-square&labelColor=0d1117" alt="uptime" />
@@ -80,20 +84,6 @@ principles:
 <img height="165" src="https://github-readme-streak-stats.demolab.com?user=bondeto&hide_border=true&background=0d1117&stroke=30363d&ring=39D353&fire=39D353&currStreakLabel=39D353&sideLabels=c9d1d9&dates=8b949e&currStreakNum=c9d1d9&sideNums=c9d1d9" alt="streak" />
 
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bondeto&layout=compact&hide_border=true&title_color=39D353&text_color=c9d1d9&bg_color=0d1117&langs_count=8" alt="top langs" />
-
-</div>
-
-<!-- ══════════════════════════ SNAKE ══════════════════════════ -->
-
-### `$ ./snake --eat-contributions`
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bondeto/bondeto/output/github-contribution-grid-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bondeto/bondeto/output/github-contribution-grid-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/bondeto/bondeto/output/github-contribution-grid-snake.svg" />
-</picture>
 
 </div>
 
